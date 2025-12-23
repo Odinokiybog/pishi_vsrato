@@ -1,0 +1,3 @@
+[submodule "FastAPI.Hexagonal-Auth-template"]
+	path = FastAPI.Hexagonal-Auth-template
+	url = https://github.com/NormanwOw/FastAPI.Hexagonal-Auth-template
